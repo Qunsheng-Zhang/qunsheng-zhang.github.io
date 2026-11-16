@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-12T06:38:19+00:00",
+  "generated_at": "2026-11-16T11:06:34+00:00",
   "source": "github-search",
   "query": "author:Qunsheng-Zhang type:pr",
   "total_count": 5,
@@ -9,6 +9,22 @@
     "closed": 0
   },
   "items": [
+    {
+      "number": 7625,
+      "title": "refactor(ErdosProblems/508): extract optimization constant 27a",
+      "repo": "google-deepmind/formal-conjectures",
+      "url": "https://github.com/google-deepmind/formal-conjectures/pull/7625",
+      "state": "open",
+      "status": "open",
+      "merged_at": null,
+      "created_at": "2026-10-26T05:13:42Z",
+      "updated_at": "2026-11-16T08:44:06Z",
+      "labels": [
+        "erdos-problems"
+      ],
+      "theme": "formal-proof",
+      "own_repo": false
+    },
     {
       "number": 7810,
       "title": "fix(GreensOpenProblems/29): separate the open problem from the false subset variant",
@@ -37,22 +53,6 @@
       "updated_at": "2026-11-04T07:21:13Z",
       "labels": [
         "arxiv"
-      ],
-      "theme": "formal-proof",
-      "own_repo": false
-    },
-    {
-      "number": 7625,
-      "title": "refactor(ErdosProblems/508): extract optimization constant 27a",
-      "repo": "google-deepmind/formal-conjectures",
-      "url": "https://github.com/google-deepmind/formal-conjectures/pull/7625",
-      "state": "open",
-      "status": "open",
-      "merged_at": null,
-      "created_at": "2026-10-26T05:13:42Z",
-      "updated_at": "2026-11-02T07:59:30Z",
-      "labels": [
-        "erdos-problems"
       ],
       "theme": "formal-proof",
       "own_repo": false
